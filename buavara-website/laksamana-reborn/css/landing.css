@@ -1,0 +1,227 @@
+/* Landing page Beranda: hero + pita diskon (hanya dipakai di index.html) */
+@font-face {
+  font-family: "LR Spartan";
+  src: url("../assets/fonts/league-spartan-800.woff2") format("woff2");
+  font-weight: 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: "LR Inter";
+  src: url("../assets/fonts/inter-900.woff2") format("woff2");
+  font-weight: 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "LR Serif";
+  src: url("../assets/fonts/pt-serif-400.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+.landing {
+  container-type: inline-size;
+  overflow: hidden;
+  /* jarak supaya kotak fitur di bawahnya tidak menutupi pita diskon */
+  padding-bottom: 60px;
+}
+
+.landing-hero {
+  position: relative;
+  aspect-ratio: 2700 / 1260;
+  background: #fdf6e0 url("../assets/hero/landing-bg.jpg") center / cover
+    no-repeat;
+}
+
+.landing-content {
+  position: absolute;
+  left: 4.6cqw;
+  top: 10.5cqw;
+}
+
+.landing-tagline {
+  display: block;
+  width: 16.07cqw;
+  margin-left: -0.45cqw;
+}
+
+.landing-title {
+  font-family: "LR Spartan", "Plus Jakarta Sans", sans-serif;
+  font-weight: 800;
+  font-size: 5.45cqw;
+  letter-spacing: -0.025em;
+  line-height: 0.975;
+  color: #ffa800;
+  margin-top: 0.75cqw;
+}
+
+.landing-text {
+  font-family: "LR Serif", Georgia, serif;
+  font-size: max(1.4cqw, 13px);
+  line-height: 1.1;
+  color: #77736b;
+  margin: -0.1cqw 0 0 0.2cqw;
+}
+
+.landing-actions {
+  display: flex;
+  align-items: center;
+  gap: 1.35cqw;
+  margin-top: 6.2cqw;
+}
+
+.landing-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5cqw;
+  font-family: "LR Inter", "Plus Jakarta Sans", sans-serif;
+  font-weight: 900;
+  font-size: max(1.66cqw, 12px);
+  line-height: 1;
+  white-space: nowrap;
+  border-radius: 999px;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.landing-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(61, 24, 26, 0.22);
+}
+
+.landing-btn-main {
+  height: max(4.55cqw, 36px);
+  padding: 0 1.25cqw;
+  background: #712f30;
+  color: #fff;
+}
+
+.landing-btn-main svg {
+  width: max(2.1cqw, 17px);
+  height: max(2.1cqw, 17px);
+}
+
+.landing-btn-line {
+  height: max(4cqw, 34px);
+  padding: 0 1.5cqw;
+  border: max(0.16cqw, 1.5px) solid #4b5565;
+  background: rgba(255, 255, 255, 0.35);
+  color: #17171a;
+}
+
+/* Pita diskon berjalan dari kanan ke kiri */
+.promo-marquee {
+  background: #712f30;
+  overflow: hidden;
+}
+
+.promo-track {
+  display: flex;
+  width: max-content;
+  padding: 2.4cqw 0;
+  animation: promo-jalan 28s linear infinite;
+}
+
+.promo-track span {
+  flex: none;
+  padding: 0 1.95cqw;
+  text-align: center;
+  font-family: "LR Inter", "Plus Jakarta Sans", sans-serif;
+  font-weight: 900;
+  font-size: max(3.35cqw, 22px);
+  letter-spacing: -0.02em;
+  line-height: 1.12;
+  color: #fff;
+}
+
+@keyframes promo-jalan {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 680px) {
+  .landing {
+    padding-bottom: 48px;
+  }
+
+  .landing-hero {
+    aspect-ratio: auto;
+    background: linear-gradient(180deg, #fffaea 0%, #f8eccb 100%);
+  }
+
+  .landing-content {
+    position: relative;
+    left: auto;
+    top: auto;
+    z-index: 1;
+    padding: 36px 20px 0;
+  }
+
+  .landing-tagline {
+    width: 190px;
+    margin-left: -5px;
+  }
+
+  .landing-title {
+    font-size: clamp(34px, 11.3cqw, 76px);
+    margin-top: 8px;
+  }
+
+  .landing-text {
+    font-size: 16px;
+    line-height: 1.35;
+    margin: 8px 0 0;
+  }
+
+  .landing-text br {
+    display: none;
+  }
+
+  .landing-actions {
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 22px;
+  }
+
+  .landing-btn {
+    font-size: clamp(12px, 3.7cqw, 15px);
+    gap: 8px;
+  }
+
+  .landing-btn-main {
+    height: 46px;
+    padding: 0 clamp(12px, 4cqw, 16px);
+  }
+
+  .landing-btn-main svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  .landing-btn-line {
+    height: 44px;
+    padding: 0 clamp(12px, 4.4cqw, 18px);
+  }
+
+  .landing-hero::after {
+    content: "";
+    display: block;
+    margin-top: -6px;
+    aspect-ratio: 1100 / 1136;
+    background: url("../assets/hero/landing-bg-mobile.jpg") center / cover
+      no-repeat;
+    -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 9%);
+    mask-image: linear-gradient(180deg, transparent 0, #000 9%);
+  }
+
+  .promo-track {
+    padding: 16px 0;
+    animation-duration: 22s;
+  }
+
+  .promo-track span {
+    padding: 0 16px;
+  }
+}

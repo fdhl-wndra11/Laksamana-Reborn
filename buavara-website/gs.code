@@ -1,0 +1,18 @@
+ini adalah kode untuk dimasukin ke appscript sebagai database website kami
+
+function doPost(e) {
+  var sheet = SpreadsheetApp.getActiveSpreadsheet().getActiveSheet();
+  var p = e.parameter;
+  sheet.appendRow([
+    p.waktu,
+    p.nama,
+    p.whatsapp,
+    p.metode_pemesanan,
+    p.alamat,
+    p.pesanan,
+    p.total,
+    p.pembayaran,
+    p.catatan
+  ]);
+  return ContentService.createTextOutput("OK");
+}
