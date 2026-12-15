@@ -1,0 +1,485 @@
+/* Halaman About (hanya dipakai di about.html) */
+@font-face {
+  font-family: "LR Dosis";
+  src: url("../assets/fonts/dosis-800.woff2") format("woff2");
+  font-weight: 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: "LR Public";
+  src: url("../assets/fonts/public-sans-400.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "LR Public";
+  src: url("../assets/fonts/public-sans-700.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "LR Public";
+  src: url("../assets/fonts/public-sans-800.woff2") format("woff2");
+  font-weight: 800;
+  font-display: swap;
+}
+
+.ab {
+  overflow: hidden;
+  font-family: "LR Public", "Plus Jakarta Sans", sans-serif;
+  color: #5c1418;
+}
+
+.ab img,
+.ab svg {
+  display: block;
+}
+
+/* ---------- Hero ---------- */
+.ab-hero {
+  position: relative;
+  min-height: 48.5vw;
+}
+
+.ab-hero-text {
+  width: 49vw;
+  padding: 4.6vw 0 0 5.4vw;
+}
+
+.ab-tag {
+  display: inline-block;
+  background: #8a1420;
+  color: #fff;
+  font-weight: 700;
+  font-size: max(1.6vw, 13px);
+  line-height: 1;
+  padding: 0.75em 1.2em;
+  border-radius: 999px;
+}
+
+.ab-title {
+  position: relative;
+  width: max-content;
+  margin-top: 1.5vw;
+  font-family: "LR Dosis", "Plus Jakarta Sans", sans-serif;
+  font-weight: 800;
+  font-size: 6vw;
+  line-height: 0.95;
+  letter-spacing: -0.01em;
+  color: #7a1418;
+}
+
+.ab-title span {
+  color: #ffa800;
+}
+
+.ab-title .ab-spark {
+  position: absolute;
+  width: 5vw;
+  left: 29.5vw;
+  top: -2.6vw;
+}
+
+.ab-line {
+  width: 32vw;
+  margin: 0.9vw 0 0 1.6vw;
+}
+
+.ab-lead {
+  margin-top: 2vw;
+  font-size: max(2vw, 14px);
+  line-height: 1.32;
+}
+
+.ab-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  margin-top: 2.2vw;
+  background: #8a1420;
+  color: #fff;
+  font-weight: 700;
+  font-size: max(1.6vw, 13px);
+  line-height: 1;
+  padding: 1em 1.7em;
+  border-radius: 999px;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.ab-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(61, 24, 26, 0.22);
+}
+
+.ab-shop {
+  position: absolute;
+  right: 0;
+  top: 0.6vw;
+  width: 47vw;
+}
+
+.ab-shop svg {
+  width: 100%;
+  height: auto;
+}
+
+/* ---------- Cerita ---------- */
+.ab-story {
+  display: grid;
+  grid-template-columns: 42vw 1fr;
+  gap: 4vw;
+  align-items: center;
+  padding: 2.6vw 5.4vw 0 3.8vw;
+  scroll-margin-top: 90px;
+}
+
+.ab-story-img {
+  border: max(0.28vw, 3px) solid #f7ae45;
+  border-radius: 5vw;
+  overflow: hidden;
+}
+
+.ab-story-img img {
+  width: 100%;
+  height: auto;
+}
+
+.ab-story-text {
+  position: relative;
+}
+
+.ab-pill {
+  display: inline-block;
+  background: #f5c6c2;
+  color: #7a1418;
+  font-weight: 700;
+  font-size: max(2.3vw, 18px);
+  line-height: 1;
+  padding: 0.55em 0.8em;
+  border-radius: 999px;
+}
+
+.ab-story-text p {
+  margin-top: 1.6vw;
+  font-size: max(1.85vw, 14px);
+  line-height: 1.5;
+  color: #7a1418;
+}
+
+.ab-story-text .ab-spark {
+  position: absolute;
+  width: 4.6vw;
+  right: -1vw;
+  top: -1.4vw;
+}
+
+/* ---------- Judul bagian ---------- */
+.ab-head {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3.2vw;
+  margin: 4vw 0 1.7vw;
+  font-weight: 800;
+  font-size: max(3.7vw, 28px);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: #7a1418;
+}
+
+.ab-head::before,
+.ab-head::after {
+  content: "";
+  width: 10.5vw;
+  height: max(0.35vw, 3px);
+  border-radius: 99px;
+  background: #f7ae45;
+}
+
+/* ---------- Visi & Misi ---------- */
+.ab-vm {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.8vw;
+  padding: 0 5.4vw;
+}
+
+.ab-vm-card {
+  display: flex;
+  align-items: center;
+  gap: 2.2vw;
+  padding: 2.2vw 2.4vw;
+  background: #f6cfc9;
+  border-radius: max(2.6vw, 20px);
+}
+
+.ab-vm-icon {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: max(10.5vw, 72px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #eeb0b1;
+}
+
+.ab-vm-icon svg {
+  width: 68%;
+}
+
+.ab-vm-card h3 {
+  font-weight: 700;
+  font-size: max(2.2vw, 18px);
+  line-height: 1.2;
+  color: #7a1418;
+}
+
+.ab-vm-card p {
+  font-size: max(1.42vw, 13px);
+  line-height: 1.38;
+}
+
+/* ---------- Nilai ---------- */
+.ab-values {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2.2vw;
+  padding: 0 6vw;
+}
+
+.ab-value {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.7vw;
+  padding: 1.6vw 1vw;
+  background: #fffdf9;
+  border-radius: max(2.2vw, 18px);
+  box-shadow: 0 5px 14px rgba(233, 150, 110, 0.28);
+  font-size: max(2.1vw, 15px);
+  line-height: 1.2;
+  color: #7a1418;
+}
+
+.ab-value svg {
+  width: max(4.6vw, 36px);
+}
+
+/* ---------- Ajakan ---------- */
+.ab-cta {
+  position: relative;
+  height: 26vw;
+  margin-top: 4.5vw;
+}
+
+.ab-cta-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.ab-cta-text {
+  position: absolute;
+  left: 7vw;
+  top: 9.2vw;
+  font-weight: 700;
+  font-size: 3.3vw;
+  line-height: 1.12;
+  color: #fff3df;
+}
+
+.ab-cta-btn {
+  position: absolute;
+  left: 47.5vw;
+  top: 10vw;
+  background: #fff1dc;
+  border: max(0.2vw, 2px) solid #f7ae45;
+  color: #7a1418;
+  font-weight: 700;
+  font-size: max(2vw, 14px);
+  line-height: 1;
+  padding: 0.95em 1.6em;
+  border-radius: 999px;
+  transition: transform 0.25s ease;
+}
+
+.ab-cta-btn:hover {
+  transform: translateY(-2px);
+}
+
+.ab-cta-cup {
+  position: absolute;
+  right: 1.5vw;
+  bottom: 0.2vw;
+  width: 28vw;
+}
+
+.ab + .site-footer {
+  position: relative;
+  margin-top: -2px;
+}
+
+@media (max-width: 680px) {
+  .ab-hero {
+    min-height: 0;
+  }
+
+  .ab-hero-text {
+    width: auto;
+    padding: 34px 20px 0;
+  }
+
+  .ab-tag,
+  .ab-btn {
+    font-size: 14px;
+  }
+
+  .ab-title {
+    margin-top: 14px;
+    font-size: clamp(38px, 12.4vw, 84px);
+  }
+
+  .ab-title .ab-spark {
+    width: 11vw;
+    left: 58vw;
+    top: -5vw;
+  }
+
+  .ab-line {
+    width: 62vw;
+    margin: 8px 0 0 4px;
+  }
+
+  .ab-lead {
+    margin-top: 16px;
+    font-size: 17px;
+    line-height: 1.45;
+  }
+
+  .ab-btn {
+    margin-top: 20px;
+  }
+
+  .ab-shop {
+    position: static;
+    width: auto;
+    margin: 18px 0 0 16px;
+  }
+
+  .ab-story {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 28px 20px 0;
+  }
+
+  .ab-story-img {
+    border-radius: 34px;
+  }
+
+  .ab-pill {
+    font-size: 20px;
+  }
+
+  .ab-story-text p {
+    margin-top: 14px;
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  .ab-story-text .ab-spark {
+    width: 44px;
+    right: 6px;
+    top: -10px;
+  }
+
+  .ab-head {
+    gap: 16px;
+    margin: 44px 0 18px;
+    font-size: 30px;
+  }
+
+  .ab-head::before,
+  .ab-head::after {
+    width: 48px;
+  }
+
+  .ab-vm {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    padding: 0 20px;
+  }
+
+  .ab-vm-card {
+    gap: 16px;
+    padding: 20px 18px;
+  }
+
+  .ab-vm-icon {
+    width: 78px;
+  }
+
+  .ab-vm-card h3 {
+    font-size: 20px;
+  }
+
+  .ab-vm-card p {
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  .ab-values {
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    padding: 0 20px;
+  }
+
+  .ab-value {
+    gap: 8px;
+    padding: 18px 10px;
+    font-size: 17px;
+  }
+
+  .ab-value svg {
+    width: 42px;
+  }
+
+  .ab-cta {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+    margin-top: 44px;
+    padding: 64px 20px 20px;
+    text-align: center;
+    background: #7a1e23;
+    border-radius: 50% 50% 0 0 / 46px 46px 0 0;
+  }
+
+  .ab-cta-bg {
+    display: none;
+  }
+
+  .ab-cta-text,
+  .ab-cta-btn,
+  .ab-cta-cup {
+    position: relative;
+    inset: auto;
+  }
+
+  .ab-cta-text {
+    font-size: clamp(24px, 7.4vw, 44px);
+  }
+
+  .ab-cta-btn {
+    margin-top: 18px;
+    font-size: 16px;
+  }
+
+  .ab-cta-cup {
+    width: min(74vw, 380px);
+    margin-top: 12px;
+  }
+}
